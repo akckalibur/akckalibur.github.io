@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.akckalibur.twa",
+    "sha256_cert_fingerprints": ["7F:95:5E:84:94:78:F7:0B:3D:CD:2A:99:1D:6B:2A:8C:76:DC:0A:02:F9:8D:90:71:A3:29:C3:81:49:E6:5B:CD"]
+  }
+}]
